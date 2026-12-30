@@ -51,7 +51,11 @@ The supplied source was checked with TypeScript, a production build, and nine au
 
 ## Contribute
 
-See [CONTRIBUTING.md](CONTRIBUTING.md). Report errors with the subject, concept name, language, expected behaviour and a minimal reproducible example. Do not include personal or patient information. Suggestions are welcome; do not assume any external contribution has been received.
+See [CONTRIBUTING.md](CONTRIBUTING.md). Report errors with the subject, concept name, language, expected behaviour and a minimal reproducible example. Do not include personal or patient information. Suggestions are welcome. If you use the project, please share specific feedback about the concepts or labs that helped you, or report an error. A GitHub star is appreciated if you genuinely find the project useful.
+
+- [Report a bug or learning issue](https://github.com/mdanwarulkarim/Data-Science-Studio-Community/issues/new?template=learning-feedback.md)
+- [Suggest an improvement](https://github.com/mdanwarulkarim/Data-Science-Studio-Community/issues/new?template=feature-request.md)
+- Teachers and students: share which topic you used, what you learned, and what could be clearer. Please avoid posting personal information.
 
 ## License status
 
